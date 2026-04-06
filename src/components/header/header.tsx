@@ -1,4 +1,4 @@
-import { ModeToggle } from "../Theme/toggle"
+import { ModeToggle } from "@/components/Theme/toggle"
 
 export const Header = () => {
   return (
